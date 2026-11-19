@@ -29,7 +29,7 @@ Plantilla de portfolio digital con lenguaje de arquitectura. HTML, CSS y JS sin 
 
 Buscá `EDITAR` en `index.html`; ahí van tus datos.
 
-**Imágenes** (en `assets/img/`): las fotos de arquitectura escandinava minimalista son de [Unsplash](https://unsplash.com/license) (uso libre, sin atribución obligatoria). Para usar tus propias fotos, reemplazá el archivo con el mismo nombre. El retrato (`retrato.svg`) es un placeholder para tu foto.
+**Imágenes** (en `assets/img/`): las fotos de arquitectura escandinava minimalista son de [Unsplash](https://unsplash.com/license) (uso libre, sin atribución obligatoria). Para usar tus propias fotos, reemplazá el archivo con el mismo nombre. Tu retrato está en `retrato.jpg` (900×1200).
 
 | Archivo | Uso | Tamaño sugerido |
 |---|---|---|
