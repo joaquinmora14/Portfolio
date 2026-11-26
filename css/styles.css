@@ -483,6 +483,10 @@ ul, ol { list-style: none; }
   .case, .case-photo, .process { display: flex; flex-direction: column; justify-content: center; }
   .case + .case, .case { border-top: 1.5px solid var(--line); }
 
+  /* Portadas de proyecto y contacto: una pantalla entera cada una */
+  .pcover { min-height: 100svh; }
+  .contact { min-height: 100svh; align-content: end; }
+
   /* Sobre mí: foto a la izquierda, todo el texto a la derecha */
   .about {
     grid-template-columns: auto minmax(0, 1fr);
