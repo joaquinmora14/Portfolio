@@ -34,8 +34,7 @@ Buscá `EDITAR` en `index.html`; ahí van tus datos.
 | Archivo | Uso | Tamaño sugerido |
 |---|---|---|
 | `retrato.svg` | Foto en Sobre mí | 900×1200 |
-| `pN-hero.jpg` | Portada e imagen principal del proyecto N | 2400×1400 |
-| `pN-a.jpg`, `pN-b.jpg` | Galería del proyecto N | 1600×1200 / 1200×1500 |
+| `crop-meetup.jpg` | Foto de C.R.O.P. en el Community Meetup | 900×495 |
 | `proceso-1…7.jpg` | Tiras de proceso | 600×1600 |
 
 Usá JPG o WebP comprimidos (menos de 400 KB cada uno) para que la página cargue rápido.
@@ -63,15 +62,6 @@ Fuentes: [Format: guía de portfolio de arquitectura](https://format.com/magazin
 
 | Archivo | Foto |
 |---|---|
-| `p1-hero.jpg` | [photo-1542718610-a1d656d1884c](https://images.unsplash.com/photo-1542718610-a1d656d1884c) |
-| `p1-a.jpg` | [photo-1518780664697-55e3ad937233](https://images.unsplash.com/photo-1518780664697-55e3ad937233) |
-| `p1-b.jpg` | [photo-1595521624992-48a59aef95e3](https://images.unsplash.com/photo-1595521624992-48a59aef95e3) |
-| `p2-hero.jpg` | [photo-1600585154340-be6161a56a0c](https://images.unsplash.com/photo-1600585154340-be6161a56a0c) |
-| `p2-a.jpg` | [photo-1600585152220-90363fe7e115](https://images.unsplash.com/photo-1600585152220-90363fe7e115) |
-| `p2-b.jpg` | [photo-1600585154526-990dced4db0d](https://images.unsplash.com/photo-1600585154526-990dced4db0d) |
-| `p3-hero.jpg` | [photo-1618221195710-dd6b41faaea6](https://images.unsplash.com/photo-1618221195710-dd6b41faaea6) |
-| `p3-a.jpg` | [photo-1524758631624-e2822e304c36](https://images.unsplash.com/photo-1524758631624-e2822e304c36) |
-| `p3-b.jpg` | [photo-1586023492125-27b2c045efd7](https://images.unsplash.com/photo-1586023492125-27b2c045efd7) |
 | `proceso-1.jpg` | [photo-1502005229762-cf1b2da7c5d6](https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6) |
 | `proceso-2.jpg` | [photo-1487958449943-2429e8be8625](https://images.unsplash.com/photo-1487958449943-2429e8be8625) |
 | `proceso-3.jpg` | [photo-1600573472550-8090b5e0745e](https://images.unsplash.com/photo-1600573472550-8090b5e0745e) |

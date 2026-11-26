@@ -298,28 +298,28 @@ ul, ol { list-style: none; }
    ========================================================= */
 .covers { display: grid; }
 .pcover {
-  position: relative; isolation: isolate;
+  --bg: var(--yellow); --fg: var(--ink);
+  position: relative;
   display: grid; place-content: center; text-align: center;
-  min-height: clamp(380px, 72svh, 820px);
+  min-height: clamp(320px, 56svh, 640px);
   padding: var(--gutter);
-  color: #fff; text-decoration: none;
-  overflow: hidden;
+  background: var(--bg); color: var(--fg); text-decoration: none;
 }
-.pcover__img {
-  position: absolute; inset: 0; z-index: -2;
-  width: 100%; height: 100%; object-fit: cover;
-  transition: transform 1.4s var(--ease);
-}
+/* Marco interior, como el borde de una lámina */
 .pcover::after {
-  content: ""; position: absolute; inset: 0; z-index: -1;
-  background: linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.45));
+  content: ""; position: absolute; inset: clamp(12px, 2vw, 24px);
+  border: 1.5px solid currentColor; opacity: .5; pointer-events: none;
 }
-.pcover:hover .pcover__img, .pcover:focus-visible .pcover__img { transform: scale(1.04); }
+.pcover--blue  { --bg: var(--blue); --fg: var(--paper); }
+.pcover--ochre { --bg: var(--ochre); }
 .pcover__phase { font-size: var(--t-s); margin-bottom: 10px; }
 .pcover__title {
   font-size: clamp(3.4rem, 11vw, 10rem);
-  font-weight: 600; line-height: .9; letter-spacing: -.045em;
+  font-weight: 700; line-height: .9; letter-spacing: -.045em;
+  font-stretch: 80%;
+  transition: font-stretch .6s var(--ease);
 }
+.pcover:hover .pcover__title, .pcover:focus-visible .pcover__title { font-stretch: 110%; }
 .pcover__sub { font-size: var(--t-s); margin-top: 14px; max-width: 34ch; margin-inline: auto; }
 
 .case { border-top: 1.5px solid var(--line); }
@@ -357,7 +357,9 @@ ul, ol { list-style: none; }
 .case__sheet dt { font-size: var(--t-xs); color: var(--mute); margin-bottom: 4px; }
 .case__sheet dd { font-size: var(--t-s); font-weight: 500; }
 
-.case__hero img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+.case__photo { margin-top: 8px; }
+.case__photo img { width: 100%; aspect-ratio: 900 / 495; object-fit: cover; }
+.case__photo figcaption { font-size: var(--t-xs); color: var(--mute); margin-top: 10px; }
 
 .case__body {
   display: grid; grid-template-columns: repeat(3, 1fr);
