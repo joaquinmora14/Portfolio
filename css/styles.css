@@ -427,7 +427,7 @@ ul, ol { list-style: none; }
   padding-bottom: 8px; margin-bottom: 12px; border-bottom: 1px solid var(--line);
 }
 .cv__grid li { display: flex; justify-content: space-between; gap: 1rem; font-size: var(--t-s); padding: 3px 0; }
-.cv__grid li span { color: var(--mute); }
+.cv__grid li span { color: var(--mute); white-space: nowrap; }
 .cv__grid li b { font-weight: 500; }
 .cv__grid .tags { display: flex; flex-wrap: wrap; gap: 6px; }
 .cv__grid .tags li { border: 1px solid var(--line); padding: 3px 10px; border-radius: 999px; }
