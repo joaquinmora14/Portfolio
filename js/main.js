@@ -2,7 +2,9 @@
 (function () {
   var root = document.documentElement;
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce) return;
+  // Sin animaciones para importadores (html.to.design, capturas): ?estatico o navegador automatizado.
+  var estatico = /[?&]estatico\b/.test(location.search) || navigator.webdriver;
+  if (reduce || estatico) return;
   root.classList.add('js');
 
   document.querySelectorAll('.plan .room').forEach(function (room, i) {
